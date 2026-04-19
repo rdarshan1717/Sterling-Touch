@@ -1,0 +1,335 @@
+.add-product {
+  min-height: 100vh;
+  padding: 40px 5%;
+  background-color: var(--mia-bg);
+  background-image: radial-gradient(circle at top right, rgba(245, 236, 228, 0.4), transparent 400px);
+}
+
+.add-product-header {
+  margin-bottom: 50px;
+  border-bottom: 1px solid var(--mia-blush);
+  padding-bottom: 30px;
+}
+
+.add-product-header h1 {
+  font-family: var(--font-serif);
+  font-size: 2.8rem;
+  color: var(--mia-text);
+  margin: 0 0 10px 0;
+  position: relative;
+}
+
+.add-product-header h1::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 60px;
+  height: 2px;
+  background: var(--mia-gold);
+}
+
+.add-product-header p {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  color: var(--mia-text-muted);
+  margin-top: 15px;
+}
+
+.add-product-container {
+  background: white;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-premium);
+  padding: 50px;
+  max-width: 1000px;
+  margin: 0 auto;
+  border: 1px solid rgba(245, 236, 228, 0.5);
+}
+
+.product-form {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.form-section h3 {
+  font-family: var(--font-serif);
+  font-size: 1.6rem;
+  color: var(--mia-text);
+  margin: 0;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--mia-blush);
+}
+
+.section-description {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  color: var(--mia-text-muted);
+  margin-bottom: 10px;
+}
+
+.image-help {
+  background: #fffaf7;
+  border: 1px solid var(--mia-blush);
+  border-radius: var(--radius);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.image-help p {
+  margin: 0 0 10px 0;
+  color: var(--mia-gold-dark);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.image-help ul {
+  margin: 0;
+  padding-left: 20px;
+  color: var(--mia-text-muted);
+  font-size: 0.85rem;
+  list-style-type: none;
+}
+
+.image-help li {
+  position: relative;
+  margin-bottom: 8px;
+}
+
+.image-help li::before {
+  content: '✦';
+  position: absolute;
+  left: -20px;
+  color: var(--mia-gold);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.form-group label {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--mia-gold);
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  padding: 15px;
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius);
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  color: var(--mia-text);
+  background: white;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: var(--mia-gold);
+  box-shadow: 0 0 0 3px rgba(197, 160, 89, 0.1);
+}
+
+.form-group textarea {
+  min-height: 120px;
+  line-height: 1.6;
+}
+
+.image-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 25px;
+  background: #fffaf7;
+  border-radius: var(--radius);
+  border: 1px solid var(--mia-blush);
+  transition: all 0.3s ease;
+}
+
+.image-input-group:hover {
+  border-color: var(--mia-gold-light);
+}
+
+.image-input-container {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.image-input-container input {
+  flex: 1;
+}
+
+.remove-image-btn {
+  background: white;
+  color: #db4437;
+  border: 1px solid #ffcdd2;
+  border-radius: var(--radius-full);
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.remove-image-btn:hover {
+  background: #db4437;
+  color: white;
+}
+
+.image-preview-container {
+  display: flex;
+  justify-content: center;
+}
+
+.image-preview {
+  width: 150px;
+  height: 150px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: white;
+  border: 1px solid var(--mia-blush);
+}
+
+.image-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.add-image-btn-mia {
+  align-self: center;
+  background: white;
+  color: var(--mia-gold);
+  border: 2px dashed var(--mia-gold-light);
+  padding: 15px 30px;
+  border-radius: var(--radius);
+  font-family: var(--font-sans);
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.add-image-btn-mia:hover {
+  background: #fffaf7;
+  border-color: var(--mia-gold);
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  color: var(--mia-text);
+  font-weight: 600;
+}
+
+.checkbox-label input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--mia-gold);
+}
+
+.form-actions {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+  padding-top: 40px;
+  border-top: 1px solid var(--mia-blush);
+}
+
+.btn-mia-cancel {
+  background: white;
+  color: var(--mia-text-muted);
+  border: 1px solid var(--gray-200);
+  padding: 15px 40px;
+  border-radius: var(--radius-full);
+  font-family: var(--font-sans);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-mia-cancel:hover {
+  border-color: var(--mia-text-muted);
+  color: var(--mia-text);
+}
+
+.btn-mia-submit {
+  background: var(--mia-gold-gradient);
+  color: white;
+  border: none;
+  padding: 15px 50px;
+  border-radius: var(--radius-full);
+  font-family: var(--font-sans);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  cursor: pointer;
+  box-shadow: var(--shadow-soft);
+  transition: all 0.3s ease;
+}
+
+.btn-mia-submit:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(197, 160, 89, 0.3);
+}
+
+.btn-mia-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 900px) {
+  .add-product-container {
+    padding: 30px 20px;
+  }
+  
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  
+  .form-actions {
+    flex-direction: column-reverse;
+  }
+  
+  .btn-mia-cancel, .btn-mia-submit {
+    width: 100%;
+  }
+}

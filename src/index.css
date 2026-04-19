@@ -1,0 +1,297 @@
+:root {
+  /* Classy Mia-inspired Color System */
+  --mia-gold: #c5a059;
+  --mia-gold-dark: #a68541;
+  --mia-gold-light: #dfc28d;
+  --mia-blush: #f5ece4;
+  --mia-text: #2d2d2d;
+  --mia-text-muted: #666666;
+  --mia-white: #ffffff;
+  --mia-bg: #fdfdfc;
+  
+  /* Gradients */
+  --mia-gold-gradient: linear-gradient(135deg, #c5a059 0%, #a68541 100%);
+  --mia-maroon: #761e30;
+  --mia-soft-gradient: linear-gradient(135deg, #f5ece4 0%, #ffffff 100%);
+
+  /* Neutrals */
+  --gray-25: #fdfdfc;
+  --gray-50: #f9fafb;
+  --gray-100: #f3f4f6;
+  --gray-200: #e5e7eb;
+  --gray-300: #d1d5db;
+
+  /* Shadows */
+  --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.05);
+  --shadow-premium: 0 10px 40px rgba(0, 0, 0, 0.08);
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  /* Typography */
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'Montserrat', sans-serif;
+
+  /* Global Settings */
+  font-family: var(--font-sans);
+  background-color: var(--mia-bg);
+  color: var(--mia-text);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  margin-top: 0;
+}
+
+/* Premium Button System */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.9rem 2.2rem;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1.5px solid transparent;
+  text-decoration: none;
+  gap: 12px;
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background: transparent;
+  color: var(--mia-text);
+  border-color: var(--mia-gold);
+}
+
+.btn-primary:hover {
+  background: var(--mia-gold);
+  color: var(--mia-white);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(197, 160, 89, 0.2);
+}
+
+.btn-gold {
+  background: var(--mia-gold);
+  color: var(--mia-white);
+}
+
+.btn-gold:hover {
+  background: var(--mia-gold-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(197, 160, 89, 0.25);
+}
+
+.btn-secondary {
+  background: var(--mia-blush);
+  color: var(--mia-text);
+}
+
+.btn-secondary:hover {
+  background: var(--mia-white);
+  border-color: var(--mia-blush);
+  transform: translateY(-2px);
+}
+
+.btn-error {
+  background: #fff5f5;
+  color: #c53030;
+  border-color: #feb2b2;
+}
+
+.btn-error:hover {
+  background: #c53030;
+  color: white;
+  border-color: #c53030;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(197, 48, 48, 0.2);
+}
+
+.btn-mia-edit {
+  background: #f0fff4;
+  color: #2f855a;
+  border-color: #9ae6b4;
+}
+
+.btn-mia-edit:hover {
+  background: #2f855a;
+  color: white;
+  border-color: #2f855a;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(47, 133, 90, 0.2);
+}
+
+.btn-mia-delete {
+  background: #fff5f5;
+  color: #c53030;
+  border-color: #feb2b2;
+}
+
+.btn-mia-delete:hover {
+  background: #c53030;
+  color: white;
+  border-color: #c53030;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(197, 48, 48, 0.2);
+}
+
+.btn-mia-view {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.6rem 1.2rem;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: white;
+  color: var(--mia-gold);
+  border: 1px solid var(--mia-gold);
+  text-decoration: none;
+}
+
+.btn-mia-view:hover {
+  background: var(--mia-gold);
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(197, 160, 89, 0.2);
+}
+
+.btn-sm {
+  padding: 0.5rem 1.25rem;
+  font-size: 0.75rem;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* Common Transitions */
+.smooth-transition {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-mia-outline {
+  background: transparent;
+  color: var(--mia-text-muted);
+  border: 1px solid var(--gray-300);
+  padding: 0.9rem 1.8rem;
+  font-size: 0.75rem;
+}
+
+.btn-mia-outline:hover {
+  border-color: var(--mia-gold);
+  color: var(--mia-gold);
+  background: var(--mia-blush-light);
+}
+
+.btn-flex-grow {
+  flex: 1;
+}
+
+.btn-huge-mia {
+  padding: 1.2rem 2.5rem !important;
+  font-size: 1rem !important;
+}
+
+.btn-mia-gold {
+  background: var(--mia-gold);
+  color: white !important;
+  border: none;
+}
+
+.btn-mia-gold:hover:not(:disabled) {
+  background: var(--mia-gold-dark);
+  color: white !important;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(166, 133, 65, 0.3);
+}
+
+.btn-mia-gold:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+/* Global Image Placeholder System */
+.mia-placeholder-img {
+  width: 100%;
+  height: 100%;
+  background: var(--mia-soft-gradient);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--mia-gold);
+  font-family: var(--font-serif);
+  position: relative;
+  overflow: hidden;
+}
+
+.mia-placeholder-img::before {
+  content: '💎';
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  filter: drop-shadow(0 2px 4px rgba(197, 160, 89, 0.2));
+}
+
+.mia-placeholder-img::after {
+  content: 'Sterling Touch Premium';
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  opacity: 0.5;
+  font-family: var(--font-sans);
+  font-weight: 600;
+}
+
+.image-loading-shimmer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.6) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  z-index: 2;
+  pointer-events: none;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
